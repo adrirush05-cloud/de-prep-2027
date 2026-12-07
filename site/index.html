@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Языковой портал — онлайн-школа иностранных языков</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link href="https://jsdelivr.net" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="index.html">
+        <span class="logo__badge">Я</span>
+        <span>Языковой портал</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link nav__link--active">Главная</a>
+        <a href="courses.html" class="nav__link">Курсы</a>
+        <a href="signup.html" class="btn btn--outline-dark btn--small">Записаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="hero__pill">Онлайн-школа иностранных языков</span>
+          <h1>Говорите с миром на его языке</h1>
+          <p class="hero__lead">Английский, китайский, итальянский и испанский онлайн. Первый урок — бесплатно.</p>
+          <div class="hero__actions">
+            <a href="signup.html" class="btn btn--orange">Записаться на бесплатный урок</a>
+            <a href="courses.html" class="btn btn--outline-light">Смотреть курсы</a>
+          </div>
+        </div>
+
+        <div class="hero__cards">
+          <a href="courses.html" class="lang-card">Английский</a>
+          <a href="courses.html" class="lang-card">Китайский</a>
+          <a href="courses.html" class="lang-card">Итальянский</a>
+          <a href="courses.html" class="lang-card">Испанский</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="advantages py-5">
+      <div class="container">
+        <h2 class="section-title mb-4">Почему выбирают «Языковой портал»</h2>
+        <div class="advantages__grid">
+
+          <article class="adv-card">
+            <div class="adv-card__num">01</div>
+            <h3>Сильные педагоги</h3>
+            <p>Курсы ведут квалифицированные педагоги, многие из которых имеют опыт работы за рубежом или являются носителями языка.</p>
+          </article>
+
+          <article class="adv-card">
+            <div class="adv-card__num">02</div>
+            <h3>Удобный график</h3>
+            <p>Возможность выбора удобного графика занятий в группах с комфортной наполняемостью (6–8 человек) или заниматься индивидуально.</p>
+          </article>
+
+          <article class="adv-card">
+            <div class="adv-card__num">03</div>
+            <h3>Честные условия</h3>
+            <p>Отсутствие скрытых платежей, гибкая система скидок.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews py-5">
+      <div class="container">
+        <h2 class="section-title mb-4">Отзывы учеников</h2>
+
+        <div class="slider">
+          <div class="slider__track">
+
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-card__text">За три месяца начала говорить свободно. Преподаватель жила в Лондоне — это чувствуется на каждом уроке.</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">АК</div>
+                <div>
+                  <div class="review-card__name">Анна К.</div>
+                  <div class="review-card__course">Английский язык</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-card__text">В группе шесть человек, каждый успевает говорить. Скрытых платежей нет — всё как в договоре.</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">ДС</div>
+                <div>
+                  <div class="review-card__name">Дмитрий С.</div>
+                  <div class="review-card__course">Китайский язык</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+              <p class="review-card__text">Съездила в Рим и уверенно общалась. Спасибо за гибкий график и скидку на второй курс.</p>
+              <div class="review-card__author">
+                <div class="review-card__avatar">МЛ</div>
+                <div>
+                  <div class="review-card__name">Мария Л.</div>
+                  <div class="review-card__course">Итальянский язык</div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+
+          <div class="slider__controls">
+            <button type="button" class="slider__arrow slider__arrow--prev" aria-label="Предыдущий отзыв">&#8249;</button>
+            <div class="slider__dots">
+              <button type="button" class="slider__dot slider__dot--active" aria-label="Слайд 1"></button>
+              <button type="button" class="slider__dot" aria-label="Слайд 2"></button>
+              <button type="button" class="slider__dot" aria-label="Слайд 3"></button>
+              <button type="button" class="slider__dot" aria-label="Слайд 4"></button>
+              <button type="button" class="slider__dot" aria-label="Слайд 5"></button>
+            </div>
+            <button type="button" class="slider__arrow slider__arrow--next" aria-label="Следующий отзыв">&#8250;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo logo--light" href="index.html">
+          <span class="logo__badge">Я</span>
+          <span>Языковой портал</span>
+        </a>
+        <p class="footer__tagline">Онлайн-школа иностранных языков</p>
+      </div>
+
+      <div class="footer__contacts">
+        <h3 class="footer__title">Контакты</h3>
+        <address class="footer__address">
+          <span>Адрес: г. Москва, ул. Тверская, д. 10, офис 5</span>
+          <span>Телефон: +7(495)-123-45-67</span>
+          <span>E-mail: info@yazykovoy-portal.ru</span>
+        </address>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/slider.js"></script>
+</body>
+</html>
