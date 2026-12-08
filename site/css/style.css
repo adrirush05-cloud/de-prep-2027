@@ -409,3 +409,361 @@ body {
   }
 }
 
+.header {
+  position: relative;
+}
+
+.btn--outline-indigo {
+  background-color: var(--white);
+  border-color: var(--indigo);
+  color: var(--indigo);
+}
+
+.btn--outline-indigo:hover {
+  background-color: var(--indigo-light);
+  color: var(--indigo);
+}
+
+.courses-section {
+  padding: 48px 0 64px;
+}
+
+.page-title {
+  font-size: clamp(28px, 4vw, 38px);
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.page-subtitle {
+  color: var(--muted);
+  font-size: 15px;
+  margin: 0 0 32px;
+}
+
+.courses {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.course-card {
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.course-card__top {
+  height: 150px;
+  background-color: var(--bg);
+}
+
+.course-card__body {
+  padding: 22px;
+}
+
+.course-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.course-card__price {
+  color: var(--indigo);
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0 0 12px;
+}
+
+.course-card__desc {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.calc-section {
+  padding: 20px 0 80px;
+}
+
+.calc__grid {
+  display: grid;
+  grid-template-columns: 1.45fr 0.85fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.calc-box {
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.calc-group {
+  margin-bottom: 24px;
+}
+
+.calc-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.calc-select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 14px;
+  color: var(--navy);
+  background-color: var(--white);
+}
+
+.calc-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.calc-pill {
+  padding: 9px 18px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background-color: var(--white);
+  color: var(--navy);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calc-pill--active {
+  background-color: var(--indigo);
+  border-color: var(--indigo);
+  color: var(--white);
+}
+
+.calc-counter {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.calc-counter__btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background-color: var(--white);
+  color: var(--navy);
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.calc-counter__val {
+  font-size: 16px;
+  font-weight: 700;
+  min-width: 22px;
+  text-align: center;
+}
+
+.calc-counter__hint {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.calc-tariffs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.tariff-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.tariff-card--active {
+  background-color: var(--indigo-light);
+  border: 2px solid var(--indigo);
+}
+
+.tariff-card__name {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.tariff-card__price {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--indigo);
+  margin-bottom: 8px;
+}
+
+.tariff-card__desc {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+}
+
+.calc-summary {
+  background-color: var(--navy);
+  color: var(--white);
+  border-radius: 16px;
+  padding: 28px;
+}
+
+.calc-summary__label {
+  font-size: 13px;
+  color: #CBD5E1;
+  margin-bottom: 8px;
+}
+
+.calc-summary__total {
+  font-size: clamp(32px, 4vw, 42px);
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.calc-summary__formula {
+  font-size: 13px;
+  color: #CBD5E1;
+  margin-bottom: 6px;
+}
+
+.calc-summary__meta {
+  font-size: 12px;
+  color: #94A3B8;
+  margin-bottom: 24px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.course-card,
+.adv-card {
+  animation: fadeUp 0.6s ease both;
+}
+
+.course-card:nth-child(2),
+.adv-card:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.course-card:nth-child(3),
+.adv-card:nth-child(3) {
+  animation-delay: 0.24s;
+}
+
+.course-card:nth-child(4) {
+  animation-delay: 0.36s;
+}
+
+.course-card:hover,
+.adv-card:hover,
+.review-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(255, 122, 26, 0.45);
+  }
+  50% {
+    box-shadow: 0 0 0 14px rgba(255, 122, 26, 0);
+  }
+}
+
+.btn--cta {
+  animation: pulse 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 28px;
+  height: 20px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.burger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: var(--navy);
+  border-radius: 2px;
+}
+
+@media (max-width: 900px) {
+  .calc__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .burger {
+    display: flex;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--line);
+    padding: 16px 20px 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    z-index: 100;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+  }
+
+  .nav.nav--open {
+    display: flex;
+  }
+}
+
+@media (max-width: 600px) {
+  .calc-tariffs,
+  .hero__cards {
+    grid-template-columns: 1fr;
+  }
+}
+.course-card__top {
+height: 180px;
+overflow: hidden;
+}

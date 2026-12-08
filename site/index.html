@@ -11,12 +11,20 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
   <header class="header">
     <div class="container header__row">
       <a class="logo" href="index.html">
         <span class="logo__badge">Я</span>
         <span>Языковой портал</span>
       </a>
+
+      <button type="button" class="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
       <nav class="nav">
         <a href="index.html" class="nav__link nav__link--active">Главная</a>
         <a href="courses.html" class="nav__link">Курсы</a>
@@ -33,11 +41,10 @@
           <h1>Говорите с миром на его языке</h1>
           <p class="hero__lead">Английский, китайский, итальянский и испанский онлайн. Первый урок — бесплатно.</p>
           <div class="hero__actions">
-            <a href="signup.html" class="btn btn--orange">Записаться на бесплатный урок</a>
+            <a href="signup.html" class="btn btn--orange btn--cta">Записаться на бесплатный урок</a>
             <a href="courses.html" class="btn btn--outline-light">Смотреть курсы</a>
           </div>
         </div>
-
         <div class="hero__cards">
           <a href="courses.html" class="lang-card">Английский</a>
           <a href="courses.html" class="lang-card">Китайский</a>
@@ -46,41 +53,33 @@
         </div>
       </div>
     </section>
-
-    <section class="advantages py-5">
+    <section class="advantages">
       <div class="container">
         <h2 class="section-title mb-4">Почему выбирают «Языковой портал»</h2>
         <div class="advantages__grid">
-
           <article class="adv-card">
             <div class="adv-card__num">01</div>
             <h3>Сильные педагоги</h3>
             <p>Курсы ведут квалифицированные педагоги, многие из которых имеют опыт работы за рубежом или являются носителями языка.</p>
           </article>
-
           <article class="adv-card">
             <div class="adv-card__num">02</div>
             <h3>Удобный график</h3>
             <p>Возможность выбора удобного графика занятий в группах с комфортной наполняемостью (6–8 человек) или заниматься индивидуально.</p>
           </article>
-
           <article class="adv-card">
             <div class="adv-card__num">03</div>
             <h3>Честные условия</h3>
             <p>Отсутствие скрытых платежей, гибкая система скидок.</p>
           </article>
-
         </div>
       </div>
     </section>
-
-    <section class="reviews py-5">
+    <section class="reviews">
       <div class="container">
         <h2 class="section-title mb-4">Отзывы учеников</h2>
-
         <div class="slider">
           <div class="slider__track">
-
             <article class="review-card">
               <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
               <p class="review-card__text">За три месяца начала говорить свободно. Преподаватель жила в Лондоне — это чувствуется на каждом уроке.</p>
@@ -92,7 +91,6 @@
                 </div>
               </div>
             </article>
-
             <article class="review-card">
               <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
               <p class="review-card__text">В группе шесть человек, каждый успевает говорить. Скрытых платежей нет — всё как в договоре.</p>
@@ -104,7 +102,6 @@
                 </div>
               </div>
             </article>
-
             <article class="review-card">
               <div class="review-card__stars" aria-label="Оценка 5 из 5">★★★★★</div>
               <p class="review-card__text">Съездила в Рим и уверенно общалась. Спасибо за гибкий график и скидку на второй курс.</p>
@@ -116,11 +113,9 @@
                 </div>
               </div>
             </article>
-
           </div>
-
           <div class="slider__controls">
-            <button type="button" class="slider__arrow slider__arrow--prev" aria-label="Предыдущий отзыв">&#8249;</button>
+            <button type="button" class="slider__arrow slider__arrow--prev" aria-label="Предыдущий отзыв">‹</button>
             <div class="slider__dots">
               <button type="button" class="slider__dot slider__dot--active" aria-label="Слайд 1"></button>
               <button type="button" class="slider__dot" aria-label="Слайд 2"></button>
@@ -128,7 +123,7 @@
               <button type="button" class="slider__dot" aria-label="Слайд 4"></button>
               <button type="button" class="slider__dot" aria-label="Слайд 5"></button>
             </div>
-            <button type="button" class="slider__arrow slider__arrow--next" aria-label="Следующий отзыв">&#8250;</button>
+            <button type="button" class="slider__arrow slider__arrow--next" aria-label="Следующий отзыв">›</button>
           </div>
         </div>
       </div>
@@ -144,7 +139,6 @@
         </a>
         <p class="footer__tagline">Онлайн-школа иностранных языков</p>
       </div>
-
       <div class="footer__contacts">
         <h3 class="footer__title">Контакты</h3>
         <address class="footer__address">
@@ -155,7 +149,8 @@
       </div>
     </div>
   </footer>
-
+  <script src="js/menu.js"></script>
   <script src="js/slider.js"></script>
 </body>
 </html>
+
