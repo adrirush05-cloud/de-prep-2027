@@ -767,3 +767,16 @@ body {
 height: 180px;
 overflow: hidden;
 }
+.slider {
+  overflow: hidden;
+  position: relative;
+}
+.slider__track {
+  display: flex;
+  transition: transform 0.4s ease-in-out;
+}
+.review-card{
+  flex: 0 0 100%;
+  box-sizing: border-box;
+  margin-right: 0;
+}
