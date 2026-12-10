@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Запись на бесплатный урок — Языковой портал</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__badge">Я</span>
+        <span class="logo__text">Языковой портал</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="courses.html" class="nav__link">Курсы</a>
+        <a href="signup.html" class="nav__btn active">Записаться</a>
+      </nav>
+    </div>
+  </header>
+  <main class="main">
+    <div class="container">
+      <div class="signup-card">
+        <h1 class="signup-card__title">Запись на бесплатный урок</h1>
+        <p class="signup-card__subtitle">Оставьте контакты — мы свяжемся и подберём группу.</p>
+        <form id="signup" novalidate>
+          <div class="field">
+            <label for="fio">ФИО <i>*</i></label>
+            <input id="fio" name="fio" type="text" required placeholder="Иванов Иван Иванович" autocomplete="name">
+            <p class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон <i>*</i></label>
+            <input id="phone" name="phone" type="tel" required placeholder="+7(___)-___-__-__" autocomplete="tel">
+            <p class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="email">E-mail <i>*</i></label>
+            <input id="email" name="email" type="email" required placeholder="name@example.com" autocomplete="email">
+            <p class="field__error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="course">Курс <i>*</i></label>
+            <select id="course" name="course" required>
+              <option value="">Выберите курс</option>
+              <option value="english">Английский язык</option>
+              <option value="german">Немецкий язык</option>
+              <option value="spanish">Испанский язык</option>
+              <option value="chinese">Китайский язык</option>
+            </select>
+            <p class="field__error" role="alert"></p>
+          </div>
+          <div class="field field--checkbox">
+            <label class="checkbox-label">
+              <input id="agree" name="agree" type="checkbox" required>
+              <span>Я согласен на обработку персональных данных <i>*</i></span>
+            </label>
+            <p class="field__error" role="alert"></p>
+          </div>
+          <button type="submit" class="btn btn--submit">Записаться</button>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <div class="footer__title">Языковой портал</div>
+        <div class="footer__desc">Онлайн-школа иностранных языков</div>
+      </div>
+      <div class="footer__col">
+        <div class="footer__title">Контакты</div>
+        <div class="footer__desc">Адрес: г. Москва, ул. Тверская, д. 10, офис 5</div>
+        <div class="footer__desc">Телефон: +7 (495) 123-45-67</div>
+        <div class="footer__desc">E-mail: info@yazykovoy-portal.ru</div>
+      </div>
+    </div>
+  </footer>
+  <script src="js/menu.js"></script>
+  <script src="js/signup.js"></script>
+</body>
+</html>

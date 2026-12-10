@@ -780,3 +780,155 @@ overflow: hidden;
   box-sizing: border-box;
   margin-right: 0;
 }
+.signup-card {
+  background: #ffffff;
+  max-width: 520px;
+  margin: 40px auto;
+  padding: 36px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.signup-card__title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.signup-card__subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #334155;
+  margin-bottom: 6px;
+}
+
+.field label i {
+  color: #ef4444;
+  font-style: normal;
+}
+
+.field input[type="text"],
+.field input[type="tel"],
+.field input[type="email"],
+.field select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #0f172a;
+  background-color: #ffffff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #4f46e5;
+}
+
+.field--checkbox .checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: #475569;
+}
+
+.field--checkbox input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #4f46e5;
+}
+
+.field__error {
+  color: #ef4444;
+  font-size: 12px;
+  margin-top: 5px;
+  min-height: 16px;
+}
+
+.field--error input,
+.field--error select {
+  border-color: #ef4444;
+  background-color: #fef2f2;
+}
+
+.btn--submit {
+  width: 100%;
+  background-color: #f97316;
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 8px;
+}
+
+.btn--submit:hover {
+  background-color: #ea580c;
+}
+
+.form-status {
+  margin-top: 12px;
+  font-size: 14px;
+  text-align: center;
+  color: #16a34a;
+  font-weight: 500;
+}
+html, body {
+  height: 100%;
+  margin: 0;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.main {
+  flex: 1 0 auto;
+
+}
+.footer {
+  flex-shrink: 0;
+}
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background-color: #E2E8F0;
+}
+.signup-card__title ,
+.signup-card__subtitle {
+  text-align: center;
+}
+.header__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+}
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
