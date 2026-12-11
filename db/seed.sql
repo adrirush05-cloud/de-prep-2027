@@ -1,4 +1,3 @@
--- Тестовое наполнение (День 10)
 USE language_portal;
 
 INSERT INTO courses (id, code, title, price_from, description, image) VALUES
